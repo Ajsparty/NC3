@@ -1,0 +1,7 @@
+series,2025 level,"typical annual change, 2022-25 (mean |%|)","largest annual change, 2022-25 (|%|)",flag a new change as notable if |change| exceeds (%)
+MSU (QCEW residual),17351.0,2.85,3.59,3.6
+"GM (QCEW est., 2021+)",6383.0,6.1,14.14,14.1
+State Gov (own2 PA),16416.0,5.49,7.66,7.7
+Local Gov core (own3 PA),6298.0,2.66,7.14,7.1
+Local Gov broad (own3 all),18910.0,2.64,3.17,3.2
+"Region, all jobs",219664.0,2.26,4.32,4.3

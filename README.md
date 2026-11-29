@@ -11,6 +11,8 @@ An annually refreshable scorecard of how Lansing's four largest institutions —
    1. [notebooks/01_footprint.ipynb](notebooks/01_footprint.ipynb) — how big is each institution?
    2. [notebooks/02_retention.ipynb](notebooks/02_retention.ipynb) — how much of its activity stays local?
    3. [notebooks/03_benefit.ipynb](notebooks/03_benefit.ipynb) — what do residents nearby actually have?
+   4. [notebooks/04_impact.ipynb](notebooks/04_impact.ipynb) — how do we draw impact from the baseline, and when is a change real?
+   5. [notebooks/05_scorecard.ipynb](notebooks/05_scorecard.ipynb) — the one-page scorecard (preferred and alternative estimate for every indicator)
    - **Regional and partner-meeting context:** [baseline_visualizations.ipynb](notebooks/baseline_visualizations.ipynb) (labor market, employment by ownership, income) and four notebooks prepared for the November 2026 partner meeting — GM footprint, county comparison, tract rankings, and a meeting snapshot. They are listed in [notebooks/README.md](notebooks/README.md) and can be run in any order.
 3. **Reproduce every project figure** — run [figure_instructions/reproduce_figures.ipynb](figure_instructions/reproduce_figures.ipynb). Steps and the figure index are in [figure_instructions/README.md](figure_instructions/README.md).
 4. **Read the results** — the report draft and presentations are in [Project_Deliverables/](Project_Deliverables/README.md).
@@ -45,7 +47,7 @@ Open the [November findings report](Project_Deliverables/NC3_Findings_by_Metric.
 | Folder or file | What it contains |
 | --- | --- |
 | [INSTALL.md](INSTALL.md) | Installation, data, testing, and troubleshooting instructions |
-| [notebooks/](notebooks/README.md) | The three analysis notebooks (run in order), their shared helper `nc3_helpers.py`, stored results in `outputs/`, and supporting notebooks |
+| [notebooks/](notebooks/README.md) | The five analysis notebooks (run in order), their shared helper `nc3_helpers.py`, stored results in `outputs/`, and supporting notebooks |
 | [figure_instructions/](figure_instructions/README.md) | One notebook that rebuilds and exports every project figure, plus the exported PNGs and the plotted tables |
 | [Data_Files/](Data_Files/README.md) | Data documentation, source catalog, and download scripts. The data files themselves are distributed separately (see [INSTALL.md](INSTALL.md)) |
 | [Project_Deliverables/](Project_Deliverables/README.md) | Report draft, presentations, and other official submissions |

@@ -1,0 +1,8 @@
+indicator,source,type of uncertainty,rule for a real change,next update
+"E1-E4 employment (QCEW high ends, region total)",QCEW (BLS),Near-complete count; definitions and suppression,"Notable if |annual change| exceeds the series' largest 2022-25 annual change, with unchanged definitions",Annual (September)
+E1 employment (LEAP/ACFR low ends),"City of Lansing ACFR, Table 15","Self-reported headcount, no method note",Directional only,"Annual (ACFR, December)"
+"C1-C5 resident outcomes (county, MSA, City of Lansing)",ACS 1-year,Survey sampling error,Real if change > sqrt(MOE1^2 + MOE2^2),Annual (September)
+"C1-C5 resident outcomes (East Lansing, all geographies 5-year)",ACS 5-year,Survey sampling error,Real if change > sqrt(2) x MOE; compare non-overlapping periods only,Next comparable: 2025-2029
+Mismatch tracts,ACS 5-year tracts + LODES,Large tract MOEs,Mismatch only if poverty significantly above region; no annual tract changes,Next comparable: 2025-2029
+W1-W2 local capture and payroll leakage,LODES + ACS commuting flows,Two sources disagree; LODES noise,Changed only if both ends move the same way and ranges do not overlap,When LODES for Michigan updates
+T-indicators GM property tax,City of Lansing BS&A parcel records,Administrative record,Any change is real; check for IFT expiry (2027-28) and reassessment,Annual (tax bills)
