@@ -19,11 +19,11 @@ Retention,W1 Jobs held by residents of the three counties,Local Government,85%,A
 Retention,W1b Jobs held by residents of the city of work,MSU,13%,ACS-calibrated,10%,LODES as published,Robust: fewer than 1 in 4,Census LODES 2021; ACS,
 Retention,W1b Jobs held by residents of the city of work,GM,22%,ACS-calibrated,12%,LODES as published,Robust: fewer than 1 in 4,Census LODES 2021; ACS,
 Retention,W1b Jobs held by residents of the city of work,State Government,19%,ACS-calibrated,12%,LODES as published,Robust: fewer than 1 in 4,Census LODES 2021; ACS,
-Retention,"W2 Big 4 payroll paid to workers outside the region, per year",Big 4,$0.5B,ACS-calibrated residency,$2.1B,LODES residency,Robust: less than half leaks,QCEW wages; LODES; ACS,Totals use the footprint and payroll definitions of notebook 02
-Retention,"T4 City income tax from workers, per year",MSU,$8.8M (East Lansing),ACS-calibrated residency,$5.1M,LODES residency,,Notebook 02 model; city rates 1% residents / 0.5% non-residents,
-Retention,"T4 City income tax from workers, per year",GM,$3.9M (Lansing),ACS-calibrated residency,$2.6M,LODES residency,,Notebook 02 model; city rates 1% residents / 0.5% non-residents,
-Retention,"T4 City income tax from workers, per year",State Government,$9.0M (Lansing),ACS-calibrated residency,$7.1M,LODES residency,,Notebook 02 model; city rates 1% residents / 0.5% non-residents,
-Retention,T4 GM + State share of Lansing's income tax,GM + State,28%,ACS-calibrated residency,21%,LODES residency,Robust: over 10%,City of Lansing ACFR; model,
+Retention,"W2 Big 4 payroll paid to workers outside the region, per year",Big 4,$0.6B of $3.9B (16%),ACS-calibrated residence,$1.7B (42%),LODES residence,Robust: less than half leaks,QCEW wages; LODES 2021; ACS commuting flows,Payroll on the preferred E1 basis; only the residence method differs
+Retention,"T4 City income tax from workers, per year",MSU,$8.8M (East Lansing),ACS-calibrated residence,$8.6M,LODES residence,,Notebook 02 model on the preferred E1 payroll; city rates 1% residents / 0.5% non-residents,
+Retention,"T4 City income tax from workers, per year",GM,$2.8M (Lansing),ACS-calibrated residence,$2.6M,LODES residence,,Notebook 02 model on the preferred E1 payroll; city rates 1% residents / 0.5% non-residents,
+Retention,"T4 City income tax from workers, per year",State Government,$9.0M (Lansing),ACS-calibrated residence,$8.4M,LODES residence,,Notebook 02 model on the preferred E1 payroll; city rates 1% residents / 0.5% non-residents,
+Retention,T4 GM + State share of Lansing's income tax,GM + State,26%,ACS-calibrated residence,24%,LODES residence,Robust: over 10%,Model; Lansing income tax FY2025 from the City of Lansing ACFR,Lansing income tax total $45.4M
 Retention,"T1 GM property tax billed, 2025",GM,$4.8M,BS&A tax bills + ACFR estimate for Grand River,—,—,One source,City of Lansing BS&A records; ACFR T7,IFT abatements expire 2027-28
 Benefit,"C1 Median household income, 2020-24",Lansing (city),"$54,382 ± 1,938",ACS 5-year (± 90% margin of error),—,—,Robust: below region,ACS 2020-24 5-year,
 Benefit,"C2 Poverty rate, 2020-24",Lansing (city),20.1% ± 1.6,ACS 5-year,—,—,Robust: above region,ACS 2020-24 5-year,
