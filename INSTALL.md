@@ -68,7 +68,7 @@ Check that the data is in place:
 python -c "from pathlib import Path; n = len(list(Path('Data_Files').glob('*.csv*'))); print(n, 'data files found'); assert Path('Data_Files/qcew_2019_2025_a_focus.csv').exists(), 'Data package not found in Data_Files/'"
 ```
 
-You should see "25 data files found" and no error. Git ignores these files, so they will not be committed by accident. [Data_Files/README.md](Data_Files/README.md) describes every file.
+You should see "26 data files found" and no error. Git ignores these files, so they will not be committed by accident. [Data_Files/README.md](Data_Files/README.md) describes every file.
 
 ### One extra public file for notebook 03
 
@@ -114,17 +114,19 @@ Start JupyterLab from the repository root with `nc3` active:
 jupyter lab
 ```
 
-Open each notebook and choose **Kernel → Restart Kernel and Run All Cells**. The analysis is three notebooks, run in this order:
+Open each notebook and choose **Kernel → Restart Kernel and Run All Cells**. The analysis is five notebooks, run in this order:
 
 | Order | Notebook | Question | Writes |
 | --- | --- | --- | --- |
 | 1 | [notebooks/01_footprint.ipynb](notebooks/01_footprint.ipynb) | How big is each Big 4 institution? Jobs, share of regional jobs, relative pay, trends | `notebooks/outputs/footprint_*.csv` |
 | 2 | [notebooks/02_retention.ipynb](notebooks/02_retention.ipynb) | How much stays local? Where workers live, payroll leaving the region, GM property tax, city income tax | `notebooks/outputs/retention_*.csv` |
 | 3 | [notebooks/03_benefit.ipynb](notebooks/03_benefit.ipynb) | What do residents have? Income, poverty, and neighborhoods where job centers and poverty overlap | `notebooks/outputs/benefit_*.csv` |
+| 4 | [notebooks/04_impact.ipynb](notebooks/04_impact.ipynb) | How do we draw impact from the baseline? Export base, effects of 100 jobs, rules for real change | `notebooks/outputs/impact_*.csv` |
+| 5 | [notebooks/05_scorecard.ipynb](notebooks/05_scorecard.ipynb) | The one-page scorecard: preferred and alternative estimate and verdict for every indicator | `notebooks/outputs/scorecard_2025.csv` |
 
-Each notebook ends with its findings, a robustness table (which conclusions hold across the range of estimates), and a list of data gaps. Each notebook runs in under a minute.
+Notebooks 01–04 each end with their findings, a robustness table (which conclusions hold under both methods), and a list of data gaps. Notebook 05 assembles the results into the scorecard, reporting a **preferred** and an **alternative** estimate for each indicator. Each notebook runs in under a minute.
 
-The results of these three notebooks are already stored in `notebooks/outputs/`, so the figure notebook (section 7) works without running them first. Re-run them to rebuild those results from the data package.
+The results of these notebooks are already stored in `notebooks/outputs/`, so the figure notebook (section 7) works without running them first. Re-run them to rebuild those results from the data package.
 
 **Supporting notebooks** in [notebooks/](notebooks/README.md) are not part of the main sequence: `baseline_visualizations.ipynb` (first baseline charts) and four notebooks prepared for the November 2026 partner meeting.
 

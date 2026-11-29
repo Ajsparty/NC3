@@ -14,6 +14,8 @@ state files or full ACFR PDFs. The files in this folder are filtered extracts.
 
 ## Files in this folder
 
+**Added November 2026:** `qcew_2019_2025_a_industry_detail.csv` — BLS QCEW annual averages for Clinton, Eaton, and Ingham, 2019–2025, by ownership and private industry at sector, 3-digit, and 4-digit NAICS detail (aggregation levels 70, 71, 74, 75, 76), with BLS location quotients. Used by `notebooks/04_impact.ipynb` for the export-base analysis. Built from the full county files that `load_lansing_sources.py --year YYYY --qtr a` writes to `lansing_data/tables/qcew_YYYY_a_full.csv`, keeping only those aggregation levels and the three counties. Suppressed cells have `disclosure_code = N` and are stored as 0.
+
 | File | Source | Geography | Year | Notes |
 |---|---|---|---|---|
 | `qcew_2019_2025_a_focus.csv` | BLS QCEW | Ingham, Eaton, Clinton, Lansing-East Lansing MSA | 2019–2025 annual | **Primary QCEW file.** 433 rows, one per area × ownership × industry × year. Adds GM detail codes `3361`, `33611`, `336111`, `3363`. MSA rows stop at 2024 (2025 MSA query returns totals only); use the sum of the 3 counties for 2025. See *QCEW suppression* below. |

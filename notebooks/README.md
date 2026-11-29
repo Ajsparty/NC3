@@ -9,8 +9,10 @@ Back to the [README](../README.md). Set up the environment and data first with [
 | 1 | [01_footprint.ipynb](01_footprint.ipynb) | How big is each Big 4 institution in the regional economy? | `footprint_*.csv` |
 | 2 | [02_retention.ipynb](02_retention.ipynb) | How much of its wages, purchasing, and taxes stays local? | `retention_*.csv` |
 | 3 | [03_benefit.ipynb](03_benefit.ipynb) | What do residents nearby actually have, and where is the mismatch? | `benefit_*.csv` |
+| 4 | [04_impact.ipynb](04_impact.ipynb) | How do we draw impact from the baseline? Export base, effects of 100 jobs, rules for real change | `impact_*.csv` |
+| 5 | [05_scorecard.ipynb](05_scorecard.ipynb) | The one-page scorecard: preferred and alternative estimate and verdict for every indicator | `scorecard_2025.csv` |
 
-All three import [nc3_helpers.py](nc3_helpers.py), which holds the shared loading, suppression handling, and geography definitions. [outputs/](outputs/) stores their results so the figures can be rebuilt without re-running the analysis. Notebook 03 needs one extra public file; see [INSTALL.md](../INSTALL.md) section 4.
+All five import [nc3_helpers.py](nc3_helpers.py), which holds the shared loading, suppression handling, and geography definitions. [outputs/](outputs/) stores their results so the figures can be rebuilt without re-running the analysis. Notebook 03 needs one extra public file; see [INSTALL.md](../INSTALL.md) section 4.
 
 ## Supporting notebooks
 

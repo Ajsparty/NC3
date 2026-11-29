@@ -1,0 +1,7 @@
+geoid,tract,poverty %,MOE (pp),significantly above region?,detectable change (pp)
+26045020202,"Census Tract 202.02, Eaton",20.59,6.57,True,9.29
+26065000600,"Census Tract 6, Ingham",36.62,12.89,True,18.22
+26065005304,"Census Tract 53.04, Ingham",36.56,10.5,True,14.85
+26065006500,"Census Tract 65, Ingham",16.99,6.54,False,9.25
+26065006600,"Census Tract 66, Ingham",31.66,8.31,True,11.75
+26065006700,"Census Tract 67, Ingham",19.14,8.3,False,11.74
