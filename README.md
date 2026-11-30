@@ -12,10 +12,10 @@ An annually refreshable scorecard of how Lansing's four largest institutions —
    2. [notebooks/02_retention.ipynb](notebooks/02_retention.ipynb) — how much of its activity stays local?
    3. [notebooks/03_benefit.ipynb](notebooks/03_benefit.ipynb) — what do residents nearby actually have?
    4. [notebooks/04_impact.ipynb](notebooks/04_impact.ipynb) — how do we draw impact from the baseline, and when is a change real?
-   5. [notebooks/05_scorecard.ipynb](notebooks/05_scorecard.ipynb) — the one-page scorecard (preferred and alternative estimate for every indicator)
+   5. [notebooks/05_scorecard.ipynb](notebooks/05_scorecard.ipynb) — the one-page scorecard (preferred and alternative estimate for every indicator). It also writes the printable scorecard web page, `Project_Deliverables/NC3_Scorecard_2025.html`.
    - **Regional and partner-meeting context:** [baseline_visualizations.ipynb](notebooks/baseline_visualizations.ipynb) (labor market, employment by ownership, income) and four notebooks prepared for the November 2026 partner meeting — GM footprint, county comparison, tract rankings, and a meeting snapshot. They are listed in [notebooks/README.md](notebooks/README.md) and can be run in any order.
 3. **Reproduce every project figure** — run [figure_instructions/reproduce_figures.ipynb](figure_instructions/reproduce_figures.ipynb). Steps and the figure index are in [figure_instructions/README.md](figure_instructions/README.md).
-4. **Read the results** — the report draft and presentations are in [Project_Deliverables/](Project_Deliverables/README.md).
+4. **Read the results** — the scorecard web page (open it in any browser), the report draft and presentations are in [Project_Deliverables/](Project_Deliverables/README.md).
 
 ## Testing and demo instructions
 
@@ -33,7 +33,7 @@ Open the [November findings report](Project_Deliverables/NC3_Findings_by_Metric.
 
 1. Follow [INSTALL.md](INSTALL.md) sections 1–4: create the `nc3` environment and copy the data files from the separately distributed data package into `Data_Files/`.
 2. Open [figure_instructions/reproduce_figures.ipynb](figure_instructions/reproduce_figures.ipynb) in JupyterLab with the `nc3` environment. Leave `RUN_LIVE_CENSUS = False` and select **Restart Kernel and Run All Cells**.
-3. Confirm that the final cell reports **21 exported figures** and prints "Figure export check passed." Check the PNGs in `figure_instructions/figures/` and compare the generated CSVs in `figure_instructions/intermediate/` with the expected results above.
+3. Confirm that the final cell reports **23 exported figures** and prints "Figure export check passed." Check the PNGs in `figure_instructions/figures/` and compare the generated CSVs in `figure_instructions/intermediate/` with the expected results above.
 
 ## Research questions
 
