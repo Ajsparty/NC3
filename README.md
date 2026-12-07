@@ -57,7 +57,8 @@ Open the [November findings report](Project_Deliverables/NC3_Findings_by_Metric.
 ## Data
 
 All inputs are public: BLS QCEW and LAUS, Census ACS and LODES, IRS migration data, and City of Lansing financial and parcel records. Because data files do not change the way code does, they are not stored in GitHub; they are shared as a data package, `Data_Files.zip`. [Data_Files/README.md](Data_Files/README.md) documents every file, and [Data_Files/source_catalog.csv](Data_Files/source_catalog.csv) lists each source with its refresh schedule. No NDA or non-public data is used.
-
+##Final project video
+https://michiganstate.sharepoint.com/sites/FS26-FS26-CMSE-495-001-ExperientialLearninginDataScienceW-2523940--NC3/_layouts/15/stream.aspx?id=%2Fsites%2FFS26%2DFS26%2DCMSE%2D495%2D001%2DExperientialLearninginDataScienceW%2D2523940%2D%2DNC3%2FShared%20Documents%2FProject%5FDeliverables%2FFinal%20Project%20Video%20NC3%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Edd9753c5%2D9f63%2D4f08%2Da341%2Ddb7b75879f72 
 ## Team
 
 Kyle Syron, Scott Wang, K M Tausif Saadman, Aidan Swenson — CMSE 495, Fall 2026. Licensed under the [MIT License](LICENSE).
