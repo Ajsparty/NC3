@@ -41,12 +41,13 @@ If `conda activate` fails in Windows PowerShell, see [Troubleshooting](#9-troubl
 
 ## 4. Add the data package
 
-The data files are **not stored in GitHub**. They are distributed separately as `Data_Files.zip`:
+The data files are **not stored in GitHub**. They are distributed separately as `Data_Files.zip`, `intermediate.zip`:
 
 - **Lansing Growth Fund:** the zip is attached to, or linked in, the project delivery email.
 - **Course instructors and reviewers:** download it from the NC3 Teams channel → **Shared** → `Data_Files`.
 
-Copy the data files into the repository's `Data_Files/` folder. The folder already contains documentation and scripts; only the data files (`.csv` and `.csv.gz`) are added.
+Copy the Data_files.zip into the repository's `Data_Files/` folder. The folder already contains documentation and scripts; only the data files (`.csv` and `.csv.gz`) are added then put the intermediate.zip into
+`figure_instructions/`
 
 PowerShell (from the repository root; change the zip path if it is not in Downloads):
 
