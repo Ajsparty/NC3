@@ -1,0 +1,2 @@
+source_id,pillar,publisher,geography,latest_vintage,refresh,machine_readable_file,access_url,notes
+qcew_2025,employment,BLS QCEW,"Counties: Ingham, Eaton, Clinton (MSA rows 2019-2024)",2019-2025 annual,each September after annual averages,qcew_2019_2025_a_focus.csv,https://data.bls.gov/cew/data/api/2025/a/area/{area_fips}.csv,Counties 26065 26045 26037. MSA code C2962 returned no industry rows for 2025 annual. Do not add MSU headcount on top of own_code 2.
